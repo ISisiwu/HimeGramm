@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>HimeGram</title>
-<script src="https://jsdelivr.net"></script>
+<script src="https://unpkg.com"></script>
 <style>
   :root {
     --bg: #0e1621; --sidebar: #17212b; --msg-in: #182533; --msg-out: #2b5278;
@@ -68,7 +68,7 @@
     <p style="color:var(--muted); font-size:13px; margin:6px 0 15px;">Бонус при входе: 1000 ⭐ и 10 💎<br>(Максимум 2 аккаунта на устройство)</p>
     <input type="text" id="auth-user" placeholder="Логин (латиницей)">
     <input type="password" id="auth-pass" placeholder="Пароль">
-    <button onclick="loginOrRegister()">Войти / Создать аккаунт</button>
+    <button id="auth-btn" onclick="loginOrRegister()">Войти / Создать аккаунт</button>
     <p id="auth-err" style="color:#ff6b6b; font-size:13px; margin-top:10px;"></p>
   </div>
 </div>
@@ -170,3 +170,4 @@
   const SUPABASE_KEY = "sb_publishable_UixU7dXAJ0ssWsYAuJSX9A_54CWnPFV";
   const CREATOR_LOGIN = "paspab";
 
+  let db = null;
